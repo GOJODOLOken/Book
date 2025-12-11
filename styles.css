@@ -1,0 +1,181 @@
+body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    background: #fdf6f0;
+    color: #333;
+}
+
+/* HEADER */
+header {
+    background: #8d6e63;
+    color: white;
+    text-align: center;
+    padding: 40px 10px;
+}
+
+header h1 {
+    font-size: 3em;
+    margin-bottom: 5px;
+}
+
+header p {
+    font-size: 1.2em;
+}
+
+/* NAV */
+nav {
+    background: #4e342e;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 15px 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1em;
+}
+
+nav a:hover {
+    color: #ffd54f;
+}
+
+/* INTRO */
+.intro {
+    text-align: center;
+    padding: 50px 20px;
+    background: #fff8f0;
+    margin-bottom: 30px;
+}
+
+.intro h2 {
+    font-size: 2em;
+    margin-bottom: 15px;
+}
+
+/* BOOK CARDS */
+.books {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px 50px 20px;
+}
+
+.books h2 {
+    text-align: center;
+    font-size: 2em;
+    margin-bottom: 30px;
+}
+
+.book-card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 220px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    margin: 10px;
+    display: inline-block;
+    vertical-align: top;
+    text-align: center;
+}
+
+.book-card h3 {
+    margin: 0 0 5px 0;
+    color: #5d4037;
+}
+
+.book-card .desc {
+    font-size: 0.9em;
+    margin-bottom: 10px;
+}
+
+.book-card .price {
+    font-weight: bold;
+    color: #8b0000;
+}
+
+/* NEW BOOKS */
+.new-books {
+    background: #fff8f0;
+    padding: 50px 20px;
+}
+
+.new-books h2 {
+    text-align: center;
+    font-size: 2em;
+    margin-bottom: 20px;
+}
+
+.new-books ul {
+    list-style: none;
+    padding: 0;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.new-books li {
+    font-size: 1.1em;
+    margin: 10px 0;
+}
+
+/* NEWSLETTER */
+.newsletter {
+    background: #ffe4b5;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.newsletter h2 {
+    font-size: 2em;
+    margin-bottom: 15px;
+}
+
+.newsletter p {
+    max-width: 600px;
+    margin: 0 auto 30px auto;
+    font-size: 1.1em;
+}
+
+.newsletter form {
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+    margin: 0 auto;
+    gap: 10px;
+}
+
+.newsletter input {
+    padding: 12px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 1em;
+}
+
+.newsletter button {
+    padding: 12px;
+    border-radius: 5px;
+    border: none;
+    background: #8d6e63;
+    color: white;
+    font-size: 1em;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.newsletter button:hover {
+    background: #5d4037;
+}
+
+/* FOOTER */
+footer {
+    background: #4e342e;
+    color: white;
+    text-align: center;
+    padding: 25px 10px;
+    margin-top: 40px;
+}
+
+footer p {
+    margin: 5px 0;
+}
